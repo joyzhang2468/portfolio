@@ -1,0 +1,36 @@
+<svg width="289" height="289" viewBox="0 0 289 289" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_ii_49_454)">
+<path d="M85.6698 179.149C69.4168 178.907 62.9692 158.008 76.2606 148.651L92.6482 137.114C98.5923 132.93 101.166 125.393 99.0228 118.447L93.1145 99.2964C88.3225 83.764 106.206 71.1739 119.212 80.9232L135.249 92.9437C141.066 97.3037 149.028 97.4224 154.972 93.2377L171.36 81.7008C184.651 72.3436 202.151 85.4612 196.898 100.844L190.422 119.81C188.073 126.689 190.42 134.299 196.237 138.659L212.273 150.679C225.28 160.429 218.212 181.126 201.959 180.883L181.92 180.585C174.651 180.476 168.14 185.06 165.791 191.94L159.314 210.906C154.061 226.288 132.193 225.962 127.401 210.43L121.493 191.279C119.35 184.333 112.977 179.557 105.709 179.448L85.6698 179.149Z" fill="#FFE9E9" fill-opacity="0.49"/>
+<g clip-path="url(#clip_inner)"><g filter="url(#filter2_f_49_454)">
+<path d="M101.29 170.263C89.337 170.085 84.595 154.715 94.3703 147.833L106.423 139.348C110.795 136.27 112.687 130.727 111.111 125.619L106.766 111.534C103.241 100.111 116.394 90.851 125.96 98.0212L137.754 106.862C142.032 110.068 147.888 110.156 152.26 107.078L164.312 98.5931C174.088 91.7112 186.959 101.359 183.095 112.672L178.332 126.621C176.604 131.68 178.331 137.277 182.609 140.484L194.403 149.324C203.969 156.495 198.771 171.717 186.817 171.538L172.079 171.319C166.733 171.239 161.944 174.611 160.217 179.67L155.453 193.619C151.59 204.932 135.507 204.692 131.982 193.269L127.637 179.184C126.061 174.076 121.374 170.563 116.029 170.483L101.29 170.263Z" fill="url(#paint0_linear_49_454)" fill-opacity="0.69"/>
+</g></g>
+</g>
+<defs>
+<clipPath id="clip_inner"><path d="M85.6698 179.149C69.4168 178.907 62.9692 158.008 76.2606 148.651L92.6482 137.114C98.5923 132.93 101.166 125.393 99.0228 118.447L93.1145 99.2964C88.3225 83.764 106.206 71.1739 119.212 80.9232L135.249 92.9437C141.066 97.3037 149.028 97.4224 154.972 93.2377L171.36 81.7008C184.651 72.3436 202.151 85.4612 196.898 100.844L190.422 119.81C188.073 126.689 190.42 134.299 196.237 138.659L212.273 150.679C225.28 160.429 218.212 181.126 201.959 180.883L181.92 180.585C174.651 180.476 168.14 185.06 165.791 191.94L159.314 210.906C154.061 226.288 132.193 225.962 127.401 210.43L121.493 191.279C119.35 184.333 112.977 179.557 105.709 179.448L85.6698 179.149Z"/></clipPath>
+<filter id="filter0_ii_49_454" x="7.38523e-05" y="-15.437" width="292.048" height="306.814" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="2.68474"/>
+<feGaussianBlur stdDeviation="10.0678"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_49_454"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="3.35592" dy="-15.4372"/>
+<feGaussianBlur stdDeviation="8.15489"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.11 0"/>
+<feBlend mode="normal" in2="effect1_innerShadow_49_454" result="effect2_innerShadow_49_454"/>
+</filter>
+<filter id="filter2_f_49_454" x="38.506" y="44.895" width="211.467" height="207.682" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="10.3027" result="effect1_foregroundBlur_49_454"/>
+</filter>
+<linearGradient id="paint0_linear_49_454" x1="119.415" y1="63.5353" x2="169.475" y2="225.798" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E1FFC8"/>
+<stop offset="1" stop-color="#FFAED5"/>
+</linearGradient>
+</defs>
+</svg>
